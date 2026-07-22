@@ -20,3 +20,6 @@ A simple Python ticket management system with priority levels.
 
 ## Video
 <video controls src="DEMO-VIDEO-1.mov" title="Title"></video>o Demo
+
+## video
+![alt text](DEMO-VIDEO-ezgif.com-video-to-gif-converter.gif)
